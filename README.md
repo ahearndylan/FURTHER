@@ -40,6 +40,7 @@ The project implements all five tasks outlined in the challenge:
 - Responsive layout with clear visual feedback after form submission.
 
 ### **Task 5 – SQL Queries**
+The SQL queries and results for Task 5 are documented in [FURTHER-Task5-DylanAhearn.pdf](FURTHER-Task5-DylanAhearn.pdf).
 - Implemented six SQL queries against the provided schema, covering:
   1. Author + book listings (with nulls if no books).
   2. USA authors.
